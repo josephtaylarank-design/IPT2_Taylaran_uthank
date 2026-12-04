@@ -10,7 +10,7 @@ use Illuminate\Support\Facades\DB;
 
 class LendingDemoSeeder extends Seeder
 {
-    private const DEBTOR_COUNT = 1_600;
+    private const DEBTOR_COUNT = 200;
 
     private const FIRST_EMAIL = 'debtor-0001@lending.example';
 

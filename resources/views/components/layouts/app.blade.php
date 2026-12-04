@@ -13,13 +13,18 @@
     <body class="min-h-screen bg-stone-100 font-sans text-stone-900 antialiased dark:bg-stone-950 dark:text-stone-100">
         <header class="bg-teal-950 text-white">
             <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-8">
-                <span class="text-lg font-semibold tracking-tight">Lending Demo</span>
+                <a href="{{ route('debtor.index') }}" class="text-lg font-semibold tracking-tight">UThank</a>
 
                 <nav aria-label="Main navigation">
-                    <a href="{{ route('debtors.index') }}"
-                        @if (request()->routeIs('debtors.index')) aria-current="page" @endif
+                    <a href="{{ route('debtor.index') }}"
+                        @if (request()->routeIs('debtor.index', 'debtors.index', 'debtor.show', 'debtors.show')) aria-current="page" @endif
                         class="inline-flex rounded-lg px-4 py-2 text-sm font-semibold hover:bg-white/15 aria-[current=page]:bg-white/10">
                         Debtors
+                    </a>
+                    <a href="{{ route('loans.index') }}"
+                        @if (request()->routeIs('loans.*')) aria-current="page" @endif
+                        class="inline-flex rounded-lg px-4 py-2 text-sm font-semibold hover:bg-white/15 aria-[current=page]:bg-white/10">
+                        Loans
                     </a>
                 </nav>
             </div>
