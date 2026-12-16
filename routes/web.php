@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\DailyCollectionReportController;
 use App\Http\Controllers\DebtorController;
 use App\Http\Controllers\LoanController;
 use Illuminate\Support\Facades\Route;
@@ -12,3 +13,5 @@ Route::resource('debtors', DebtorController::class)->only(['index', 'show']);
 Route::get('/debtor', [DebtorController::class, 'index'])->name('debtor.index');
 Route::get('/debtor/{debtor}', [DebtorController::class, 'show'])->name('debtor.show');
 Route::resource('loans', LoanController::class)->only(['index', 'show']);
+Route::get('/reports/daily-collection', [DailyCollectionReportController::class, 'index'])
+    ->name('reports.daily_collection');

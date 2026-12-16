@@ -15,7 +15,7 @@
             <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-8">
                 <a href="{{ route('debtor.index') }}" class="text-lg font-semibold tracking-tight">UThank</a>
 
-                <nav aria-label="Main navigation">
+                <nav aria-label="Main navigation" class="flex flex-wrap items-center gap-1">
                     <a href="{{ route('debtor.index') }}"
                         @if (request()->routeIs('debtor.index', 'debtors.index', 'debtor.show', 'debtors.show')) aria-current="page" @endif
                         class="inline-flex rounded-lg px-4 py-2 text-sm font-semibold hover:bg-white/15 aria-[current=page]:bg-white/10">
@@ -25,6 +25,11 @@
                         @if (request()->routeIs('loans.*')) aria-current="page" @endif
                         class="inline-flex rounded-lg px-4 py-2 text-sm font-semibold hover:bg-white/15 aria-[current=page]:bg-white/10">
                         Loans
+                    </a>
+                    <a href="{{ route('reports.daily_collection') }}"
+                        @if (request()->routeIs('reports.*')) aria-current="page" @endif
+                        class="inline-flex rounded-lg px-4 py-2 text-sm font-semibold hover:bg-white/15 aria-[current=page]:bg-white/10">
+                        Reports
                     </a>
                 </nav>
             </div>
